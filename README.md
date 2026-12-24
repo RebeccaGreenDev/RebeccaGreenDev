@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hey there, I'm RebeccaGreenDev 🎸
 
-<!--
-**RebeccaGreenDev/RebeccaGreenDev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Just building things. Open-source maintainer.
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 📍 Based in Medellin, Colombia
+- 🗣️ Learning Russian
+- 🌱 Learning Lithuanian and Turkish
+- 🔭 Currently building a parser for an obscure format
+- Java, Rust, SQL, C++, Rust & Linux, JavaScript & Node.js
+- Enjoys reading papers
+- Trying to keep the plants alive
+- 🔨 Building a game prototype
+- 📚 Learning Haskell and Dart
